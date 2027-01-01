@@ -1,21 +1,30 @@
 # Quality Pixels
 
-A photo gallery website built with HTML, CSS and Bootstrap.
-
-## Pages
-
-- `index.html`: home page
-- `gallery.html`: list of albums
-- `album1.html`: photos in the first album
+A gallery of HD stills from Tamil films. Plain HTML, CSS and JavaScript, with no build step and nothing loaded from other sites.
 
 ## Run it
 
-There's nothing to install. Open `index.html` in your browser. You need an internet connection, because Bootstrap and the fonts load from the web.
+Open `index.html` in your browser.
 
 ```bash
 git clone https://github.com/thedirtyastro/Quality_pixels.git
 ```
 
-## Add photos
+## Add a film
 
-Put your images in `assets/images/` and add them to `album1.html`. To make another album, copy `album1.html` and link to it from `gallery.html`.
+1. Save the still as WebP at two widths, 720px and up to 1600px, in `assets/stills/`. Name them `<slug>-720.webp` and `<slug>-1600.webp`.
+2. Add a line for the film at the top of `assets/js/site.js`.
+
+The original JPGs are in `assets/images/`.
+
+## Files
+
+```
+index.html            The whole site
+assets/css/site.css   Styles
+assets/js/site.js     Film list, film picker and full-size viewer
+assets/stills/        Web-sized stills
+assets/fonts/         Archivo (SIL Open Font License)
+gallery.html          Sends old links to the films section
+album1.html           Sends old links to the films section
+```
